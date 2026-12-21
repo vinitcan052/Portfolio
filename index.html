@@ -201,9 +201,9 @@
         </span>
       </li>
       <li>
-        <a href="https://github.com/vinitcan052" target="_blank">
+        <a href="https://github.com/vinitcan0025" target="_blank">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-          github.com/vinitcan052
+          github.com/vinitcan0025
         </a>
       </li>
       <li>
@@ -264,7 +264,7 @@
         <button class="btn btn-ghost" onclick="show('contact',null)">Get In Touch</button>
       </div>
       <div class="home-stats">
-        <div class="stat"><div class="stat-n">6</div><div class="stat-l">Projects</div></div>
+        <div class="stat"><div class="stat-n">8</div><div class="stat-l">Projects</div></div>
         <div class="stat"><div class="stat-n">5+</div><div class="stat-l">Skills</div></div>
         <div class="stat"><div class="stat-n">2</div><div class="stat-l">Certs</div></div>
         <div class="stat"><div class="stat-n">MCA</div><div class="stat-l">Pursuing</div></div>
@@ -329,31 +329,105 @@
       <h1>What I've <em>Built</em></h1>
       <div class="rule"></div>
       <div class="proj-list">
-
-        <!-- 1: Banking System API -->
+        <!-- E-Commerce Customer Segmentation & Analysis -->
         <div class="proj-card">
           <div class="proj-header">
-            <div class="proj-name">Banking System API</div>
-            <div class="proj-tags"><span class="ptag">Python</span><span class="ptag">FastAPI</span><span class="ptag">MySQL</span></div>
+            <div class="proj-name">E-Commerce Customer Segmentation &amp; Analysis</div>
+            <div class="proj-tags"><span class="ptag">Python</span><span class="ptag">Pandas</span><span class="ptag">NumPy</span><span class="ptag">Matplotlib</span><span class="ptag">Seaborn</span></div>
           </div>
-          <p class="proj-desc">A transaction-safe banking system API supporting full account management and financial operations, built with FastAPI and MySQL.</p>
+          <p class="proj-desc">An exploratory data analysis and customer segmentation project on 50,000 e-commerce customers, with KPI summary cards and multi-chart dashboards built in Matplotlib and Seaborn.</p>
           <ul class="proj-points">
-            <li>Developed a transaction-safe banking system supporting account management and financial operations</li>
-            <li>Implemented ACID-compliant transaction handling (commit/rollback) to ensure data consistency and reliability</li>
-            <li>Designed relational database schema with constraints for secure and optimized data storage</li>
-            <li>Built RESTful APIs for deposits, withdrawals, and transaction history with validation and error handling</li>
-            <li>Handled concurrent transaction scenarios to prevent race conditions and data inconsistency</li>
-            <li>Implemented structured transaction logging for auditability and traceability</li>
+            <li>Analyzed 50,000 customer records across 17 countries and 157 cities, performing data cleaning, missing-value handling, duplicate and whitespace validation, and IQR-based outlier detection using Pandas and NumPy</li>
+            <li>Engineered demographic, tenure, recency, engagement, and composite customer-scoring features to segment customers into four value tiers</li>
+            <li>Built KPI summary cards and multi-chart dashboards in Matplotlib and Seaborn to evaluate spending, retention, satisfaction, and return/complaint rates</li>
           </ul>
+          <div class="screenshots">
+            <img src="ecom_dashboard1.png" alt="E-Commerce Dashboard 1: Customer Profile and Value" onclick="openLightbox(this.src)" title="Click to enlarge"/>
+            <img src="ecom_dashboard2.png" alt="E-Commerce Dashboard 2: Engagement and Retention" onclick="openLightbox(this.src)" title="Click to enlarge"/>
+          </div>
           <div class="proj-links">
-            <a href="https://github.com/vinitcan052/banking_system_api" target="_blank" class="proj-link">
+            <a href="https://github.com/vinitcan0025/Customer_Segmentation" target="_blank" class="proj-link">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
               View on GitHub
             </a>
           </div>
         </div>
 
-        <!-- 2: Inventory Management (Full-Stack, Deployed) -->
+        <!-- Pizza Sales Analysis -->
+        <div class="proj-card">
+          <div class="proj-header">
+            <div class="proj-name">Pizza Sales Analysis</div>
+            <div class="proj-tags"><span class="ptag">MySQL</span><span class="ptag">Advanced Excel</span><span class="ptag">Pivot Tables</span><span class="ptag">KPI Dashboard</span></div>
+          </div>
+          <p class="proj-desc">A sales analysis project using MySQL for KPI calculation and an interactive Excel dashboard covering order trends, category and size mix, and best- and worst-selling pizzas.</p>
+          <ul class="proj-points">
+            <li>Analyzed 48,620 sales records covering 21,350 orders and $817,860.05 in revenue using MySQL, calculating key business KPIs including total revenue, total orders, pizzas sold, average order value, and average pizzas per order</li>
+            <li>Developed an interactive Excel dashboard to analyze daily and hourly order trends, sales contribution by pizza category and size, and best- and worst-selling pizzas to identify business trends and product performance</li>
+          </ul>
+          <div class="screenshots single">
+            <img src="pizza_dashboard.png" alt="Pizza Sales Excel Dashboard" onclick="openLightbox(this.src)" title="Click to enlarge"/>
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com/vinitcan0025/Pizza_Sales_Analysis" target="_blank" class="proj-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Employee Attrition Analysis Dashboard -->
+        <div class="proj-card">
+          <div class="proj-header">
+            <div class="proj-name">Employee Attrition Analysis Dashboard</div>
+            <div class="proj-tags"><span class="ptag">Power BI</span><span class="ptag">DAX</span><span class="ptag">HR Analytics</span></div>
+          </div>
+          <p class="proj-desc">An interactive Power BI dashboard analyzing employee attrition trends, job satisfaction, salary distribution, and workforce demographics for HR insights.</p>
+          <ul class="proj-points">
+            <li>Developed an interactive Employee Attrition dashboard in Power BI to analyze employee turnover trends, job satisfaction, salary distribution, and workforce demographics</li>
+            <li>Created dynamic KPI cards to monitor attrition rate (19.67%), employee count (5,042), average salary, and department-wise attrition</li>
+            <li>Implemented DAX measures, calculated columns, and interactive filters to identify key factors influencing employee attrition and retention</li>
+            <li>Designed HR-focused visualizations for age groups, education background, overtime impact, job roles, and performance ratings</li>
+            <li>Utilized data modeling, dashboard storytelling, and interactive reporting to transform workforce data into actionable HR insights</li>
+          </ul>
+          <div class="screenshots">
+            <img src="emp1.png" alt="Employee Attrition Dashboard Page 1" onclick="openLightbox(this.src)" title="Click to enlarge"/>
+            <img src="emp2.png" alt="Employee Attrition Dashboard Page 2" onclick="openLightbox(this.src)" title="Click to enlarge"/>
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com/vinitcan052/Emp-attrition-analysis-powerbi-dashboard" target="_blank" class="proj-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Road Accident Analysis Dashboard -->
+        <div class="proj-card">
+          <div class="proj-header">
+            <div class="proj-name">Road Accident Analysis Dashboard</div>
+            <div class="proj-tags"><span class="ptag">Power BI</span><span class="ptag">DAX</span><span class="ptag">Data Analytics</span></div>
+          </div>
+          <p class="proj-desc">A multi-page interactive Power BI dashboard analyzing road accident severity, hotspots, weather conditions, vehicle involvement, and driver demographics across India.</p>
+          <ul class="proj-points">
+            <li>Developed a multi-page interactive dashboard using Microsoft Power BI to analyze accident severity, hotspots, weather conditions, vehicle involvement, and driver demographics</li>
+            <li>Designed dynamic KPI cards to track total accidents (3,000), casualties (15,198), fatalities (7,366), and severity distribution</li>
+            <li>Implemented DAX measures, calculated columns, and custom aggregations for peak accident timing, age-group analysis, and vehicle-wise distribution</li>
+            <li>Built interactive features including slicers, tooltips, navigation buttons, cross-filtering, and drill interactions</li>
+            <li>Applied geospatial mapping and dashboard storytelling to transform raw accident data into actionable BI insights</li>
+          </ul>
+          <div class="screenshots">
+            <img src="road1.png" alt="Road Accident Dashboard Page 1" onclick="openLightbox(this.src)" title="Click to enlarge"/>
+            <img src="road2.png" alt="Road Accident Dashboard Page 2" onclick="openLightbox(this.src)" title="Click to enlarge"/>
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com/vinitcan052/road-accident-analysis-powerbi-dashboard" target="_blank" class="proj-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Inventory Management System -->
         <div class="proj-card">
           <div class="proj-header">
             <div class="proj-name">Inventory Management System</div>
@@ -382,74 +456,7 @@
           </div>
         </div>
 
-        <!-- 3: Road Accident Dashboard -->
-        <div class="proj-card">
-          <div class="proj-header">
-            <div class="proj-name">Road Accident Analysis Dashboard</div>
-            <div class="proj-tags"><span class="ptag">Power BI</span><span class="ptag">DAX</span><span class="ptag">Data Analytics</span></div>
-          </div>
-          <p class="proj-desc">A multi-page interactive Power BI dashboard analyzing road accident severity, hotspots, weather conditions, vehicle involvement, and driver demographics across India.</p>
-          <ul class="proj-points">
-            <li>Developed a multi-page interactive dashboard using Microsoft Power BI to analyze accident severity, hotspots, weather conditions, vehicle involvement, and driver demographics</li>
-            <li>Designed dynamic KPI cards to track total accidents (3,000), casualties (15,198), fatalities (7,366), and severity distribution</li>
-            <li>Implemented DAX measures, calculated columns, and custom aggregations for peak accident timing, age-group analysis, and vehicle-wise distribution</li>
-            <li>Built interactive features including slicers, tooltips, navigation buttons, cross-filtering, and drill interactions</li>
-            <li>Applied geospatial mapping and dashboard storytelling to transform raw accident data into actionable BI insights</li>
-          </ul>
-          <div class="screenshots">
-            <img src="road1.png" alt="Road Accident Dashboard Page 1" onclick="openLightbox(this.src)" title="Click to enlarge"/>
-            <img src="road2.png" alt="Road Accident Dashboard Page 2" onclick="openLightbox(this.src)" title="Click to enlarge"/>
-          </div>
-          <div class="proj-links">
-            <a href="https://github.com/vinitcan052/road-accident-analysis-powerbi-dashboard" target="_blank" class="proj-link">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-              View on GitHub
-            </a>
-          </div>
-        </div>
-
-        <!-- 4: Employee Attrition Dashboard -->
-        <div class="proj-card">
-          <div class="proj-header">
-            <div class="proj-name">Employee Attrition Analysis Dashboard</div>
-            <div class="proj-tags"><span class="ptag">Power BI</span><span class="ptag">DAX</span><span class="ptag">HR Analytics</span></div>
-          </div>
-          <p class="proj-desc">An interactive Power BI dashboard analyzing employee attrition trends, job satisfaction, salary distribution, and workforce demographics for HR insights.</p>
-          <ul class="proj-points">
-            <li>Developed an interactive Employee Attrition dashboard in Power BI to analyze employee turnover trends, job satisfaction, salary distribution, and workforce demographics</li>
-            <li>Created dynamic KPI cards to monitor attrition rate (19.67%), employee count (5,042), average salary, and department-wise attrition</li>
-            <li>Implemented DAX measures, calculated columns, and interactive filters to identify key factors influencing employee attrition and retention</li>
-            <li>Designed HR-focused visualizations for age groups, education background, overtime impact, job roles, and performance ratings</li>
-            <li>Utilized data modeling, dashboard storytelling, and interactive reporting to transform workforce data into actionable HR insights</li>
-          </ul>
-          <div class="screenshots">
-            <img src="emp1.png" alt="Employee Attrition Dashboard Page 1" onclick="openLightbox(this.src)" title="Click to enlarge"/>
-            <img src="emp2.png" alt="Employee Attrition Dashboard Page 2" onclick="openLightbox(this.src)" title="Click to enlarge"/>
-          </div>
-          <div class="proj-links">
-            <a href="https://github.com/vinitcan052/Emp-attrition-analysis-powerbi-dashboard" target="_blank" class="proj-link">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-              View on GitHub
-            </a>
-          </div>
-        </div>
-
-        <!-- 5: CLI Inventory -->
-        <div class="proj-card">
-          <div class="proj-header">
-            <div class="proj-name">CLI Inventory Management System</div>
-            <div class="proj-tags"><span class="ptag">Python</span><span class="ptag">MySQL</span></div>
-          </div>
-          <p class="proj-desc">A relational inventory and sales management system built in the terminal with full reporting capabilities.</p>
-          <ul class="proj-points">
-            <li>Implemented CRUD operations for products and sales records</li>
-            <li>Designed relational schema with foreign keys and joins</li>
-            <li>Built transactional stock update and sales processing logic</li>
-            <li>Generated inventory and sales reports using SQL aggregates</li>
-          </ul>
-        </div>
-
-        <!-- 6: CLI Restaurant -->
+        <!-- CLI Restaurant Management System -->
         <div class="proj-card">
           <div class="proj-header">
             <div class="proj-name">CLI Restaurant Management System</div>
@@ -464,6 +471,43 @@
           </ul>
         </div>
 
+        <!-- CLI Inventory Management System -->
+        <div class="proj-card">
+          <div class="proj-header">
+            <div class="proj-name">CLI Inventory Management System</div>
+            <div class="proj-tags"><span class="ptag">Python</span><span class="ptag">MySQL</span></div>
+          </div>
+          <p class="proj-desc">A relational inventory and sales management system built in the terminal with full reporting capabilities.</p>
+          <ul class="proj-points">
+            <li>Implemented CRUD operations for products and sales records</li>
+            <li>Designed relational schema with foreign keys and joins</li>
+            <li>Built transactional stock update and sales processing logic</li>
+            <li>Generated inventory and sales reports using SQL aggregates</li>
+          </ul>
+        </div>
+
+        <!-- Banking System API -->
+        <div class="proj-card">
+          <div class="proj-header">
+            <div class="proj-name">Banking System API</div>
+            <div class="proj-tags"><span class="ptag">Python</span><span class="ptag">FastAPI</span><span class="ptag">MySQL</span></div>
+          </div>
+          <p class="proj-desc">A transaction-safe banking system API supporting full account management and financial operations, built with FastAPI and MySQL.</p>
+          <ul class="proj-points">
+            <li>Developed a transaction-safe banking system supporting account management and financial operations</li>
+            <li>Implemented ACID-compliant transaction handling (commit/rollback) to ensure data consistency and reliability</li>
+            <li>Designed relational database schema with constraints for secure and optimized data storage</li>
+            <li>Built RESTful APIs for deposits, withdrawals, and transaction history with validation and error handling</li>
+            <li>Handled concurrent transaction scenarios to prevent race conditions and data inconsistency</li>
+            <li>Implemented structured transaction logging for auditability and traceability</li>
+          </ul>
+          <div class="proj-links">
+            <a href="https://github.com/vinitcan052/banking_system_api" target="_blank" class="proj-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              View on GitHub
+            </a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -548,9 +592,9 @@
           <div class="c-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.7 12.27 19.79 19.79 0 0 1 1.61 3.68 2 2 0 0 1 3.59 1.5h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.5 16.92z"/></svg></div>
           <div><div class="c-type">Phone</div><div class="c-val">+91 78272 66732</div></div>
         </a>
-        <a href="https://github.com/vinitcan052" target="_blank" class="c-card">
+        <a href="https://github.com/vinitcan0025" target="_blank" class="c-card">
           <div class="c-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></div>
-          <div><div class="c-type">GitHub</div><div class="c-val">github.com/vinitcan052</div></div>
+          <div><div class="c-type">GitHub</div><div class="c-val">github.com/vinitcan0025</div></div>
         </a>
         <a href="https://www.linkedin.com/in/vinit-singh-7bb46b36a" target="_blank" class="c-card">
           <div class="c-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
